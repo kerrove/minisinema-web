@@ -10,10 +10,13 @@ colors:
   poster-matte: "#292d35"
 typography:
   display:
-    fontFamily: "Arial, Helvetica, sans-serif"
+    fontFamily: "Manrope, Arial, sans-serif"
     fontSize: "clamp(2rem, 6.4vw, 5.25rem)"
-    fontWeight: 700
+    fontWeight: 800
     lineHeight: 1.04
+  body:
+    fontFamily: "Manrope, Arial, sans-serif"
+    fontWeight: 450
 ---
 
 # СнимиСинема
@@ -28,7 +31,7 @@ typography:
 
 ## Typography
 
-Arial следует макету. Заголовки крупные и плотные, описания свободнее по межстрочному интервалу. Названия фильмов остаются обычным текстом рядом с постерами.
+Manrope используется для заголовков, навигации и основного текста. Насыщенность 800 выделяет заголовки, 450 сохраняет читаемость описаний. Кириллица и латиница загружаются с сайта, лицензия хранится рядом с файлами шрифта.
 
 ## Layout
 
