@@ -1,18 +1,18 @@
-import { CredibilitySection } from "@/widgets/credibility";
-import { FormatsSection } from "@/widgets/formats";
-import { Hero } from "@/widgets/hero";
-import { PeopleSection } from "@/widgets/people";
+import { Hero, SiteHeader } from "@/widgets/hero";
 import { ProjectsSection } from "@/widgets/projects";
+import { AboutSection, ContactSection } from "@/widgets/studio";
 
 export default function Home() {
   return (
-    <main>
-      <Hero />
-      <ProjectsSection />
-      <FormatsSection />
-      <CredibilitySection />
-      <PeopleSection />
-      <a className="back-to-top" href="#top" aria-label="Вернуться наверх">Наверх</a>
-    </main>
+    <>
+      <a className="skip-link" href="#main">К содержанию</a>
+      <SiteHeader />
+      <main className="site-width" id="main">
+        <Hero />
+        <AboutSection />
+        <ProjectsSection />
+      </main>
+      <ContactSection />
+    </>
   );
 }

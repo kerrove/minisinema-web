@@ -1,1 +1,1 @@
-export { Hero } from "./ui/hero";
+export { Hero, SiteHeader } from "./ui/hero";

@@ -11,14 +11,6 @@ const nextConfig: NextConfig = {
 	reactCompiler: true,
 	reactStrictMode: true,
 	poweredByHeader: false,
-	turbopack: {
-		rules: {
-			'*.css': {
-				loaders: ['@tailwindcss/turbopack'],
-				as: '*.css',
-			},
-		},
-	},
 }
 
 export default nextConfig
