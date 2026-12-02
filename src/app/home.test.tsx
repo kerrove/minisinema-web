@@ -4,11 +4,13 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import Home from "./page";
 
-test("the hero renders a decorative edge line and readable copy before hydration", () => {
+test("the hero keeps its edge line and heading in the same constrained block", () => {
   const html = renderToStaticMarkup(<Home />);
+  const hero = html.match(/<section[^>]*id="top"[^>]*>[\s\S]*?<\/section>/)?.[0] ?? "";
 
-  assert.match(html, /<span[^>]*class="hero__edge"[^>]*aria-hidden="true"/);
-  assert.match(html, /<h1[^>]*>.*Большие истории/);
+  assert.match(hero, /^<section[^>]*class="[^"]*\bsite-width\b/);
+  assert.match(hero, /<span[^>]*class="hero__edge"[^>]*aria-hidden="true"/);
+  assert.match(hero, /<h1[^>]*>.*Большие истории/);
   assert.doesNotMatch(html, /style="[^"]*opacity:0(?:;|")/);
 });
 

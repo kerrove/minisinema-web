@@ -1,4 +1,6 @@
-import { HeroIntro } from "./hero-intro";
+import { AnimatedHeading } from "@/shared/ui/animated-heading";
+
+import { HeroEdge } from "./hero-edge";
 
 export function SiteHeader() {
   return (
@@ -17,14 +19,15 @@ export function SiteHeader() {
 
 export function Hero() {
   return (
-    <section className="hero frame" id="top" aria-labelledby="hero-title">
-      <HeroIntro>
-        <h1 id="hero-title">
+    <section className="hero frame site-width" id="top" aria-labelledby="hero-title">
+      <div className="hero__copy">
+        <AnimatedHeading as="h1" id="hero-title">
           <span>Большие истории</span>{" "}
           <span>на любых экранах.</span>
-        </h1>
+        </AnimatedHeading>
         <p>Кино <span aria-hidden="true">/</span> Сериалы <span aria-hidden="true">/</span> Микродрамы</p>
-      </HeroIntro>
+      </div>
+      <HeroEdge />
     </section>
   );
 }

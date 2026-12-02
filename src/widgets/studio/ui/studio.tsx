@@ -1,10 +1,12 @@
+import { AnimatedHeading } from "@/shared/ui/animated-heading";
+
 export function AboutSection() {
   return (
     <section className="about frame" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">
+      <AnimatedHeading as="h2" id="about-title">
         <span>Кино.</span>{" "}
         <span>В разных измерениях.</span>
-      </h2>
+      </AnimatedHeading>
       <p>Создаём фильмы, сериалы и микродрамы.<br />Работаем с разными жанрами и форматами.</p>
     </section>
   );
@@ -13,7 +15,7 @@ export function AboutSection() {
 export function ContactSection() {
   return (
     <footer className="contact site-width frame" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Контакты</h2>
+      <AnimatedHeading as="h2" id="contact-title">Контакты</AnimatedHeading>
       <div className="contact__statement">
         <p>Мы верим в истории, которые сближают поколения, открывают новые миры и помогают лучше понять друг друга.</p>
         <p>Именно такое кино мы хотим создавать.</p>

@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { completedProjects, upcomingProjects, type Project } from "@/entities/project";
+import { AnimatedHeading } from "@/shared/ui/animated-heading";
 
 import { ProjectPoster } from "./project-poster";
 
@@ -20,7 +21,7 @@ function ProjectFrame({ project }: { project: Project }) {
         />
       </ProjectPoster>
       <div className="project-frame__copy">
-        <h3 id={titleId}>{project.title}</h3>
+        <AnimatedHeading as="h3" id={titleId}>{project.title}</AnimatedHeading>
         <p className="project-frame__format">{project.format}</p>
         <div className="project-frame__description">
           {project.description.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -36,12 +37,12 @@ export function ProjectsSection() {
     <div id="projects">
       <section className="project-group frame" aria-labelledby="completed-title">
         <p className="project-group__label">Реализованные проекты</p>
-        <h2 id="completed-title">Уже в кадре.</h2>
+        <AnimatedHeading as="h2" id="completed-title">Уже в кадре.</AnimatedHeading>
         {completedProjects.map((project) => <ProjectFrame key={project.id} project={project} />)}
       </section>
       <section className="project-group frame" aria-labelledby="upcoming-title">
         <p className="project-group__label">Проекты в разработке</p>
-        <h2 id="upcoming-title">Следующий кадр.</h2>
+        <AnimatedHeading as="h2" id="upcoming-title">Следующий кадр.</AnimatedHeading>
         {upcomingProjects.map((project) => <ProjectFrame key={project.id} project={project} />)}
       </section>
     </div>
