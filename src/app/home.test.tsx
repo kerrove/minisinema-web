@@ -4,6 +4,14 @@ import { renderToStaticMarkup } from "react-dom/server";
 
 import Home from "./page";
 
+test("the hero renders a decorative edge line and readable copy before hydration", () => {
+  const html = renderToStaticMarkup(<Home />);
+
+  assert.match(html, /<span[^>]*class="hero__edge"[^>]*aria-hidden="true"/);
+  assert.match(html, /<h1[^>]*>.*Большие истории/);
+  assert.doesNotMatch(html, /style="[^"]*opacity:0(?:;|")/);
+});
+
 test("the homepage follows the customer deck's order", () => {
   const html = renderToStaticMarkup(<Home />);
   const anchors = [

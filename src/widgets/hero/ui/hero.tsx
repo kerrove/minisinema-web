@@ -1,3 +1,5 @@
+import { HeroIntro } from "./hero-intro";
+
 export function SiteHeader() {
   return (
     <header className="site-header">
@@ -16,13 +18,13 @@ export function SiteHeader() {
 export function Hero() {
   return (
     <section className="hero frame" id="top" aria-labelledby="hero-title">
-      <div className="hero__copy">
+      <HeroIntro>
         <h1 id="hero-title">
           <span>Большие истории</span>{" "}
           <span>на любых экранах.</span>
         </h1>
         <p>Кино <span aria-hidden="true">/</span> Сериалы <span aria-hidden="true">/</span> Микродрамы</p>
-      </div>
+      </HeroIntro>
     </section>
   );
 }

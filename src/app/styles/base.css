@@ -56,7 +56,7 @@ a:focus-visible {
   margin-inline: auto;
 }
 
-.frame + .frame,
+.about,
 .project-group,
 .contact {
   border-top: 1px solid var(--rule);

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { MotionProvider } from "./motion-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -8,5 +9,9 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="ru"><body>{children}</body></html>;
+  return (
+    <html lang="ru">
+      <body><MotionProvider>{children}</MotionProvider></body>
+    </html>
+  );
 }

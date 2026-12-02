@@ -7,10 +7,12 @@ export default function Home() {
     <>
       <a className="skip-link" href="#main">К содержанию</a>
       <SiteHeader />
-      <main className="site-width" id="main">
+      <main id="main">
         <Hero />
-        <AboutSection />
-        <ProjectsSection />
+        <div className="site-width">
+          <AboutSection />
+          <ProjectsSection />
+        </div>
       </main>
       <ContactSection />
     </>
