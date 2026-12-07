@@ -1,1 +1,1 @@
-export { AboutSection, ContactSection } from "./ui/studio";
+export { ContactSection } from "./ui/studio";

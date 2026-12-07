@@ -73,6 +73,26 @@
   line-height: 1.5;
 }
 
+.project-frame__links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.project-frame__links a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--sand);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.project-frame__links a:hover {
+  color: var(--paper);
+}
+
 @media (max-width: 43.75rem) {
   .project-frame {
     grid-template-columns: minmax(0, 1fr);

@@ -5,4 +5,5 @@ export interface Project {
   description: readonly string[];
   poster: string;
   note?: string;
+  watchLinks?: readonly { label: string; href: string }[];
 }

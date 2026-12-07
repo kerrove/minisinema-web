@@ -27,6 +27,11 @@ function ProjectFrame({ project }: { project: Project }) {
           {project.description.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
         {project.note && <p className="project-frame__note">{project.note}</p>}
+        {project.watchLinks?.length ? (
+          <div className="project-frame__links">
+            {project.watchLinks.map(({ href, label }) => <a key={href} href={href}>{label}</a>)}
+          </div>
+        ) : null}
       </div>
     </article>
   );
